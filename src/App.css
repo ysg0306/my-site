@@ -188,12 +188,20 @@
   display: grid;
   place-items: center;
   padding: 32px;
-  background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 55%, #f7f5ff 100%);
+  background: linear-gradient(180deg, #ffedd5 0%, #fec89a 40%, #fcae6d 100%);
 }
 
 .hero {
   width: min(1140px, 100%);
   display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 32px;
+  padding: 54px;
+  border-radius: 36px;
+  background: rgba(255, 251, 242, 0.96);
+  box-shadow: 0 28px 80px rgba(31, 43, 80, 0.12);
+  border: 1px solid rgba(252, 171, 81, 0.24);
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
   gap: 32px;
